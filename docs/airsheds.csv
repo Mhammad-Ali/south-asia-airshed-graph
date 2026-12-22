@@ -1,0 +1,20 @@
+airshed,name,stations,countries,cross_border,winter_pm25,mean_r,span_km,lat,lon
+A01,Lahore airshed,85,"Pakistan 81, India 4",True,187.4,0.74,782.0,31.5,74.31
+A02,Delhi airshed,68,India 68,False,168.0,0.81,236.0,28.59,77.23
+A03,Kolkata airshed,44,India 44,False,75.8,0.73,796.0,23.13,87.0
+A04,Islamabad airshed,35,Pakistan 35,False,119.1,0.76,260.0,33.72,73.06
+A05,Mumbai airshed,32,India 32,False,61.2,0.69,1070.0,19.21,72.91
+A06,Kathmandu airshed,32,"Nepal 28, India 4",True,83.1,0.8,464.0,27.68,85.29
+A07,Jaipur airshed,23,India 23,False,68.8,0.68,620.0,26.51,75.64
+A08,Delhi 2 airshed,18,"India 16, Nepal 2",True,83.8,0.69,510.0,28.98,77.74
+A09,Chennai airshed,16,India 16,False,57.4,0.72,1061.0,13.1,79.96
+A10,Multan airshed,14,Pakistan 14,False,167.6,0.85,222.0,29.38,71.68
+A11,Karachi airshed,12,Pakistan 12,False,86.0,0.82,152.0,24.87,67.11
+A12,Lucknow airshed,8,India 8,False,67.3,0.64,92.0,26.8,80.91
+A13,Nagpur airshed,8,India 8,False,60.7,0.7,369.0,21.13,79.05
+A14,Multan 2 airshed,8,Pakistan 8,False,173.2,0.84,23.0,30.18,71.46
+A15,Quetta airshed,8,Pakistan 8,False,47.2,0.75,14.0,30.21,66.98
+A16,Agra airshed,6,India 6,False,69.0,0.7,142.0,26.48,78.17
+A17,Bhopal airshed,6,India 6,False,63.6,0.66,297.0,23.25,77.41
+A18,Jaipur 2 airshed,6,India 6,False,55.0,0.72,284.0,26.27,73.06
+A19,Varanasi airshed,5,India 5,False,56.0,0.71,120.0,25.43,81.92
