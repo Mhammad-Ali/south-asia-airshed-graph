@@ -88,9 +88,14 @@ For comparison, the **Delhi airshed** (68 Indian stations) averaged 168.0 µg/m�
 
 ### The cross-border links in Neo4j
 
-<p align="center"><img src="docs/neo4j_cross_border.png" alt="Pakistan-India links in Neo4j Browser" width="480"></p>
+<table>
+  <tr>
+    <td align="center"><img src="docs/neo4j_pakistan_highlighted.png" alt="Pakistani stations highlighted" width="380"><br><b>Pakistan's 24 stations</b> (orange)</td>
+    <td align="center"><img src="docs/neo4j_cross_border.png" alt="Indian stations highlighted" width="380"><br><b>India's 8 stations</b> (orange)</td>
+  </tr>
+</table>
 
-All 32 Pakistan–India links, as Neo4j Browser draws them. Orange dots are the **8 Indian stations** and grey dots the **24 Pakistani stations**, so every line crosses the border. Two Indian stations act as hubs: **Ganga Nagar, Meerut** links to 11 Pakistani stations, mostly around Lahore, Gujranwala and Sialkot, and **Sector 22, Chandigarh** to 10 in the Sialkot and Gujranwala area, several of them shared. The positions show the network, not geography; the map above shows where the stations are.
+All 32 Pakistan–India links, as Neo4j Browser draws them, shown twice: on the left the Pakistani stations are highlighted, on the right the Indian ones. Every line joins one station in each country, so every line crosses the border. Just **8 Indian stations** link to **24 Pakistani ones**, and two of them act as hubs: **Ganga Nagar, Meerut** links to 11 Pakistani stations, mostly around Lahore, Gujranwala and Sialkot, and **Sector 22, Chandigarh** to 10 in the Sialkot and Gujranwala area, several of them shared. The positions show the network, not geography; the map above shows where the stations are.
 
 ### Questions asked in Cypher
 
