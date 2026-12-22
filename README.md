@@ -71,7 +71,7 @@ Airsheds are then found with the **Louvain** community algorithm (NetworkX), wei
 
 ### The airsheds
 
-![Airshed map](docs/airsheds_map.png)
+<p align="center"><img src="docs/airsheds_map.png" alt="Airshed map" width="600"></p>
 
 The airsheds in Pakistan, by winter PM2.5:
 
@@ -88,7 +88,7 @@ For comparison, the **Delhi airshed** (68 Indian stations) averaged 168.0 µg/m�
 
 ### The cross-border links in Neo4j
 
-![Pakistan-India links in Neo4j Browser](docs/neo4j_cross_border.png)
+<p align="center"><img src="docs/neo4j_cross_border.png" alt="Pakistan-India links in Neo4j Browser" width="480"></p>
 
 All 32 Pakistan–India links, as Neo4j Browser draws them. Orange dots are the **8 Indian stations** and grey dots the **24 Pakistani stations**, so every line crosses the border. Two Indian stations act as hubs: **Ganga Nagar, Meerut** links to 11 Pakistani stations, mostly around Lahore, Gujranwala and Sialkot, and **Sector 22, Chandigarh** to 10 in the Sialkot and Gujranwala area, several of them shared. The positions show the network, not geography; the map above shows where the stations are.
 
